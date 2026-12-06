@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEF3FB"/><stop offset="1" stop-color="#8EA9D3"/></linearGradient></defs><rect x=".5" y=".5" width="31" height="31" rx="8" fill="#141B27" stroke="#33415A"/><path d="M9.5 6h6v13H23l3 7H9.5z" fill="url(#s)"/></svg>

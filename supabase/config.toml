@@ -1,0 +1,21 @@
+project_id = "wushjajrbchpguadncoa"
+
+# The platform's built-in JWT check does not understand the new publishable/secret API keys,
+# so it is switched off here. Each function verifies the signed-in user itself
+# (see requireUser in functions/_shared/common.ts); the OAuth callback is called by Google
+# and is protected by a single-use state value instead.
+[functions.gmail-oauth-start]
+verify_jwt = false
+
+[functions.gmail-oauth-callback]
+verify_jwt = false
+
+[functions.gmail-sync]
+verify_jwt = false
+
+[functions.analyze-emails]
+verify_jwt = false
+
+# Called by the database schedule, not by the site; protected by a private secret (see its code).
+[functions.scheduled-sync]
+verify_jwt = false
