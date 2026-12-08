@@ -46,11 +46,11 @@ To set up the backend: run the SQL files in `supabase/migrations/` in order, dep
 `SITE_URL`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`,
 `TELEGRAM_OWNER_EMAIL`. Replace the project URL in `config.toml` and in the scheduling migration with your own.
 
-## Limitations
+# Limitations
 
 The Google app is in Testing mode, so only approved test users can connect Gmail and access must be
 renewed weekly. The project runs on free tiers with their usual limits.
 
-## About
+# About
 
 Built with Claude Code. Product requirements, design decisions, service setup and testing by me.
